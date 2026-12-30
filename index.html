@@ -115,12 +115,12 @@
           <h2>3 devis gratuits, près de chez vous</h2>
           <p>Dites-nous votre besoin. On vous met en relation avec des installateurs vérifiés. Sans engagement, sans spam, et on reste indépendants.</p>
         </div>
-        <form class="lead" id="leadForm" action="https://formsubmit.co/tfb.holding@gmail.com" method="POST">
-          <input type="hidden" name="_subject" value="Nouveau lead devis - Autonomie Libre">
-          <input type="hidden" name="_template" value="table">
-          <input type="hidden" name="_captcha" value="false">
-          <input type="text" name="_honey" style="display:none">
-          <input type="hidden" name="_next" value="https://thibautfresneaupro-png.github.io/autonomie-seniors/merci.html">
+        <form class="lead" id="leadForm" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="CLE_WEB3FORMS">
+          <input type="hidden" name="subject" value="Nouveau lead devis - Autonomie Libre">
+          <input type="hidden" name="from_name" value="Autonomie Libre">
+          <input type="hidden" name="redirect" value="https://thibautfresneaupro-png.github.io/autonomie-seniors/merci.html">
+          <input type="checkbox" name="botcheck" style="display:none">
           <div><label for="name">Votre nom</label><input id="name" name="name" required placeholder="Marie Dupont"></div>
           <div><label for="phone">Téléphone</label><input id="phone" name="phone" type="tel" required placeholder="06 12 34 56 78"></div>
           <div><label for="city">Ville / code postal</label><input id="city" name="city" required placeholder="Lyon, 69000"></div>
